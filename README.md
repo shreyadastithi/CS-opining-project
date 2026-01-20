@@ -1,6 +1,6 @@
 # Shreya Das Tithi - Portfolio Website
 
-A beautiful, responsive portfolio website showcasing the work and skills of Shreya Das Tithi.
+A responsive portfolio website showcasing the work and skills of Shreya Das Tithi.
 
 ## Features
 
